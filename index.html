@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <nav
+      class="bg-cyan-400 py-2 px-7 text-white font-bold text-xl font-serif italic"
+    >
+      Feedback-Form
+    </nav>
+    <div class="p-4">
+      <form class="p-4 border border-gray-300 shadow-lg py-7 my-10">
+        <input
+          class="border shadow-md border-gray-300 w-full rounded-md p-2 placeholder:text-md"
+          type="text"
+          placeholder="Enter the Full Name"
+        />
+        <label class="text-gray-400 text-md mt-2"
+          >Please select How many person with you ?</label
+        >
+        <select
+          class="border shadow-md border-gray-300 my-1 w-full p-1.5 rounded-md"
+        >
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+        </select>
+        <label class="text-gray-400 text-md"
+          >Please Enter The Full Address:</label
+        >
+        <textarea
+          class="border shadow-md my-2 border-gray-300 w-full rounded-md p-7"
+        ></textarea>
+        <button
+          class="bg-emerald-400 shadow-md w-full my-2 p-2 rounded-lg text-white font-bold hover:bg-emerald-500 cursor-pointer"
+        >
+          Save
+        </button>
+      </form>
+
+      <div class="formGroup">
+        <div class="relative border border-gray-300 shadow-md p-6">
+        <h1 class="text-xl font-bold font-serif italic">Reshma Kushwaha</h1>
+        <p class="text-md text-gray-500 italic my-2">
+          Vijay  Nagar, Indore (M.P.)
+        </p>
+        <button
+          class="absolute top-3 right-4 cursor-pointer hover:bg-red-700 bg-red-500 p-2 rounded-md text-white"
+        >
+          <i class="fa-solid fa-trash"></i>
+        </button>
+      </div>
+      </div>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
